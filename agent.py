@@ -26,7 +26,7 @@ class Agent:
         self.gamma = 0.995
         self.epsilon = 1.0
         self.epsilon_min = 0.01
-        self.epsilon_decay = 0.999
+        self.epsilon_decay = 0.998
 
     def choose_action(self, state):
 
